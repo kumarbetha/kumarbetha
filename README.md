@@ -26,6 +26,6 @@
 
 ## Connect
 
-Visakhapatnam, India (IST) · [Email](mailto:kumarbetha630@gmail.com) · [LinkedIn](https://www.linkedin.com/in/betha-kumar-4b07a0222/) · [Portfolio](https://github.com/kumarbetha)
+Visakhapatnam, India (IST) · [Email](mailto:kumarbetha630@gmail.com) · [LinkedIn](https://www.linkedin.com/in/betha-kumar-4b07a0222/) · [Portfolio](https://kumarbetha.github.io)
 
 Open to **Generative AI Engineer / LLM Systems** opportunities—reach out to discuss RAG evaluation, agentic architectures, or production AI reliability.
