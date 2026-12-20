@@ -26,8 +26,10 @@ Also built: [doc-intelligence-extractor](https://github.com/kumarbetha/doc-intel
 - **Learning:** Model Context Protocol (MCP) & multi-agent LangGraph evaluations
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kumarbetha&show_icons=true&hide_border=true&count_private=true&bg_color=00000000#gh-light-mode-only" alt="GitHub Stats" width="420" />
-  <img src="https://github-readme-stats.vercel.app/api?username=kumarbetha&show_icons=true&hide_border=true&count_private=true&theme=github_dark&bg_color=00000000#gh-dark-mode-only" alt="GitHub Stats" width="420" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kumarbetha&show_icons=true&hide_border=true&count_private=true&theme=github_dark&bg_color=00000000" />
+    <img src="https://github-readme-stats.vercel.app/api?username=kumarbetha&show_icons=true&hide_border=true&count_private=true&bg_color=00000000" alt="GitHub Stats" width="420" />
+  </picture>
 </p>
 
 Explore the repos, pick up a `good first issue` in [enterprise-rag-eval-pipeline](https://github.com/kumarbetha/enterprise-rag-eval-pipeline/blob/main/CONTRIBUTING.md), or follow **[@kumarbetha](https://github.com/kumarbetha)** · Visakhapatnam, India (IST).
