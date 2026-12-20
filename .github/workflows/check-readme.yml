@@ -1,0 +1,28 @@
+name: Profile README Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify README exists and fits one-screen budget
+        run: |
+          test -s README.md
+          LINES=$(wc -l < README.md)
+          echo "README.md line count: $LINES"
+          if [ "$LINES" -gt 60 ]; then
+            echo "README.md exceeds 60-line one-screen target."
+            exit 1
+          fi
+      - name: Check for accidental secrets or API keys
+        run: |
+          if grep -E "(sk-[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{30,})" README.md; then
+            echo "Potential secret detected in README.md!"
+            exit 1
+          fi
